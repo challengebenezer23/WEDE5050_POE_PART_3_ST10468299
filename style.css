@@ -1,0 +1,347 @@
+
+*, *:before, *:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1rem;
+    background: #fffdfa;
+    color: #442c19;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem 2rem 0.5rem 2rem;
+    background: linear-gradient(90deg, #fde1be 0%, #fff8ed 100%);
+    box-shadow: 0 2px 8px rgba(180, 143, 94, 0.07);
+}
+header img {
+    border-radius: 50%;
+    max-width: 80px;
+    height: 80px;
+}
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.07em;
+    margin-bottom: 0.2em;
+    color: #924f1d;
+}
+header p {
+    font-size: 1.1rem;
+    color: #b0833a;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    background: #fff9ed;
+    border-bottom: 1px solid #ffe1b4;
+    padding: 0.7rem 0;
+    font-size: 1.1rem;
+}
+nav a {
+    color: #8d4a00;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.4em 0.9em;
+    border-radius: 18px;
+    transition: background 0.2s, color 0.2s;
+}
+nav a[aria-current="page"] {
+    background: #ffe1b4;
+    color: #6a3002;
+}
+nav a:hover, nav a:focus {
+    background: #ffda9d;
+    color: #6a3002;
+}
+.section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+    background: #fffdfa;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px 0 rgba(220, 170, 90, 0.09);
+}
+.hero {
+    background: url('bakery_hero.jpg') center/cover no-repeat, linear-gradient(to bottom, #fff8ed 80%, #fde1be 100%);
+    text-align: center;
+    padding: 3rem 1rem 4rem 1rem;
+    margin-bottom: 2rem;
+}
+.hero-content h2 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: #c8842f;
+    margin-bottom: 0.4em;
+    letter-spacing: 0.03em;
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1.2s cubic-bezier(.33,1.25,.68,1), transform 1s cubic-bezier(.33,1.25,.68,1);
+}
+.home-animate.slidein {
+    opacity: 1;
+    transform: translateY(0px);
+}
+.hero-content p {
+    font-size: 1.15rem;
+    color: #7c4b15;
+}
+.features-row {
+    display: flex;
+    gap: 2.4rem;
+    justify-content: center;
+    margin: 2rem 0 1rem 0;
+    flex-wrap: wrap;
+}
+.feature-card {
+    background: #fff6e0;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(220, 170, 90, 0.13);
+    padding: 1.4rem;
+    min-width: 230px;
+    max-width: 310px;
+    text-align: center;
+}
+.feature-card img {
+    display: block;
+    margin: 0 auto 1em auto;
+    border-radius: 50%;
+}
+.products-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.product-card {
+    background: #fff6e0;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(220, 170, 90, 0.09);
+    padding: 1.2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+.product-card img {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 12px;
+    margin: 0 auto;
+    box-shadow: 0 2px 8px #e7cfa6;
+}
+.product-card h3 {
+    font-size: 1.23rem;
+    color: #b0833a;
+    margin-bottom: 0.35em;
+}
+.product-card p {
+    font-size: 1rem;
+    color: #5b3b17;
+}
+footer {
+    background: #fff4dd;
+    color: #b0833a;
+    text-align: center;
+    padding: 1.1rem 0 1rem 0;
+    margin-top: auto;
+    font-size: 1rem;
+    border-top: 1px solid #ffe1b4;
+}
+.about-tabs, .contact-tabs, .recipes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-evenly;
+    margin: 2rem 0 1rem 0;
+}
+.about-tab, .contact-tab, .recipe {
+    background: #fff6e0;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(220, 170, 90, 0.07);
+    padding: 1.5rem;
+    flex: 1 1 320px;
+    min-width: 260px;
+    max-width: 400px;
+}
+.about-tab h3, .contact-tab h3 {
+    color: #b0833a;
+    margin-bottom: 0.7em;
+}
+.newsletter-form, .contact-form, #enquiryForm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    max-width: 400px;
+}
+.newsletter-form input[type="email"], .contact-form input, .contact-form select, .contact-form textarea, #enquiryForm input, #enquiryForm select, #enquiryForm textarea {
+    padding: 0.6em;
+    border-radius: 14px;
+    border: 1px solid #eeb45b;
+    font-size: 1em;
+}
+.newsletter-form button, .contact-form button, #enquiryForm button, .modal-btn  {
+    background: #b0833a;
+    color: #fffdfa;
+    border: none;
+    border-radius: 14px;
+    padding: 0.6em 1.35em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.newsletter-form button:hover, .contact-form button:hover, #enquiryForm button:hover, .modal-btn:hover, .modal-btn:focus {
+    background: #eeb45b;
+    color: #7c4b15;
+}
+.map-container {
+    margin-top: 1em;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.map-container iframe {
+    width: 100%;
+    border-radius: 10px;
+    min-height: 190px;
+}
+.tabs {
+    display: flex;
+    gap: 0.7em;
+    flex-wrap: wrap;
+}
+.tab-btn {
+    background: #f8e5cd;
+    border: 1px solid #b0833a;
+    color: #924f1d;
+    padding: 0.67em 1.5em;
+    margin-right: 0.4em;
+    border-radius: 16px 16px 0 0;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+.tab-btn.active, .tab-btn:focus {
+    background: #eeb45b;
+    color: #6a3002;
+    outline: none;
+}
+.tab-content {
+    display: none;
+    background: #fffdfa;
+    border-radius: 12px;
+    margin-top: -4px;
+    padding: 2rem 1.5rem;
+    box-shadow: 0 2px 12px rgba(220, 170, 90, 0.05);
+}
+.tab-content.active {
+    display: block;
+}
+.lightbox {
+    display: flex;
+    position: fixed;
+    z-index: 1040;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background: rgba(60, 40, 14, 0.23);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.lightbox-img {
+    max-width: 95vw;
+    max-height: 70vh;
+    border-radius: 9px;
+    margin-bottom: 0.8em;
+    box-shadow: 0 4px 32px #b0833a70;
+}
+#closeLightbox {
+    align-self: end;
+    cursor: pointer;
+    font-size: 2.2em;
+    color: #b0833a;
+    margin-right: 0.8em;
+    font-weight: 700;
+}
+.modal {
+    display: none; /* Hidden by default */
+    z-index: 1050;
+    position: fixed; left: 0; top: 0; width: 100vw; height: 100vh;
+    background: rgba(60, 40, 14, 0.18);
+    justify-content: center; align-items: center;
+}
+.modal-content {
+    background: #fff8ed;
+    padding: 2rem 2.1rem;
+    border-radius: 15px;
+    min-width: 300px;
+    max-width: 90vw;
+    box-shadow: 0 4px 30px #eeb45b90;
+    position: relative;
+    text-align: left;
+}
+.close-modal {
+    position: absolute; right: 1.2rem; top: 1rem;
+    font-size: 2rem;
+    color: #eeb45b;
+    background: none; border: none;
+    cursor: pointer;
+}
+.contact-flex {
+    display: flex;
+    gap: 2.4em;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.contact-details {
+    min-width: 220px; max-width: 340px;
+}
+@media (max-width: 900px) {
+    .features-row, .about-tabs, .contact-tabs, .recipes, .products-list, .contact-flex {
+        gap: 1rem;
+    }
+    .feature-card, .about-tab, .contact-tab, .recipe, .product-card, .contact-details {
+        min-width: 170px;
+        max-width: 98vw;
+        padding: 1rem;
+    }
+    .hero-content h2 {
+        font-size: 1.5rem;
+    }
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0.5rem;
+    }
+    nav {
+        flex-direction: column;
+        gap: 0.6em;
+        padding: 0.5rem 0;
+        font-size: 1rem;
+    }
+    .section {
+        padding: 1rem 0.4rem;
+        width: 98%;
+        margin: 1.2rem auto;
+    }
+    .features-row, .about-tabs, .contact-tabs, .recipes, .products-list, .contact-flex {
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+    .hero-content h2 {
+        font-size: 1.12rem;
+    }
+    .feature-card img, .product-card img { max-width: 95%; }
+}
